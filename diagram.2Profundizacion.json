@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -7.2,
+      "left": 145.8,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 169.4,
+      "left": 153.6,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 9.9, "left": -139.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "dht1:SDA", "esp:4", "green", [ "v19.2", "h57.7", "v-48" ] ],
+    [ "dht1:VCC", "esp:3V3.1", "red", [ "v28.8", "h67.2", "v-115.2", "h0", "v-9.6" ] ],
+    [ "bz1:1", "esp:GND.4", "black", [ "v19.2", "h-67.2", "v134.4" ] ],
+    [ "bz1:2", "esp:1", "red", [ "v28.8", "h-67.6", "v-38.4" ] ],
+    [ "btn1:2.l", "esp:GND.4", "black", [ "h-38.4", "v29" ] ],
+    [ "btn1:1.l", "esp:47", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}

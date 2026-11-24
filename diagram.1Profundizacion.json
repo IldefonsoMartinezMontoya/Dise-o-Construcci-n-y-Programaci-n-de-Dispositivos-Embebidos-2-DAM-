@@ -11,7 +11,7 @@
       "attrs": {}
     },
     { "type": "wokwi-potentiometer", "id": "pot1", "top": 56.3, "left": 19, "attrs": {} },
-    { "type": "wokwi-rgb-led", "id": "rgb1", "top": 90.4, "left": 346.7, "attrs": {} },
+    { "type": "wokwi-rgb-led", "id": "rgb1", "top": 90.4, "left": 346.7, "attrs": { "common": "cathode" } },
     {
       "type": "wokwi-servo",
       "id": "servo1",
